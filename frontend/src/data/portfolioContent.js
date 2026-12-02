@@ -259,6 +259,40 @@ export const ABOUT_PAGE_CONTENT = {
       'Since November 2019, serving as Chief Information Security Officer and Head of Information Security at eNoah has centered my work on enterprise security architecture, governance, and risk management—combining operational discipline with transparent, board-conscious perspective where decisions carry enduring organizational importance.',
     ],
   },
+  /*
+   * TODO: Client confirmation requested on specific phrasing and details in executiveBiography.
+   * Section: About - ExecutiveBiography (Client-Provided Narrative)
+   * Pending clarification:
+   *   1. Duration claim ('Twenty five years' / 'twenty five years') vs 'Over 20 years' / 2003–2026 timeline.
+   *   2. Family-controlled business, local markets/properties, asset facilities, board/shareholders, and portfolio decisions phrasing under the eNoah (2019) section.
+   *   3. Whether minor grammar/spelling quirks should remain verbatim or be copy-edited later.
+   * Note: Included word-for-word as supplied without alteration per client instruction.
+   */
+  executiveBiography: {
+    eyebrow: 'Executive Biography',
+    heading: 'Twenty five years on the seam between IT Engineers and their Clients',
+    milestones: [
+      { year: '2003', label: 'Master in Computer Software Engineering' },
+      { year: '2006', label: 'Module Lead · Data Centre Migration Project' },
+      { year: '2008', label: 'Senior Test Lead · Infosys' },
+      { year: '2009', label: 'Head – QA & Testing Services · Zylog Systems' },
+      { year: '2014', label: "Master's of Business Administration" },
+      { year: '2016', label: 'Associate Vice President · T24 & Wealth Suite' },
+      { year: '2019', label: 'CISO & Head of Information Security · eNoah' },
+    ],
+    paragraphs: [
+      'In the year 2006, I started working as a module lead and managed a team of 20 members. I planned directly and co-ordinated a cross functional team’s activities to manage and implement project and interrelated work packages from contract/proposal initiation to final operational stage. I used to led a team of 44 members for Data Centre Migration Project. My first project manager taught me to walk a proposed sequence of work before defending it in a meeting.',
+      'I grew up in South Indian Family. I graduated my Master in Computer Software Engineering in 2003. I have done Master’s of Business Administration in 2014. I supported my team, progress records and preparation of information for my Client’s meetings.',
+      'My early assignments taught me to ask how a constant follow up will help in building Customer Relations and what a late response will led to the loss.',
+      'I also learnt to respect the boundary of my role. An observation could be valuable without giving me the authority to improvise a technical change or make a commercial commitment.',
+      'In 2008, I moved to Tamil Nadu, I became a Senior Test Lead in one of the MNC - “Infosys”. I led a team of 16 members and handled 8 applications for Microsoft. Provided strategic direction, undertook test planning, Worked on the documentation, Cost Estimation, Requirements etc. Worked as a single point of contact for all the BICOE applications. This work helped me to learn stakeholder management as single handedly I established and maintained various test environments to ensure proper coverage throughout all testing phases.',
+      'I moved to Zylog Systems in June 2009 as a Head - Quality Assurance and Testing Services. I led a team of more than 100 members in the testing horizontal. I managed end-to-end workflows and drive Quality Assurance Best Practices and Processes. I served as a single point of contact for all testing related activities in 35+ projects and verticals. I spent there half of decades and formed two COE’s for Automation and Performance Testing.',
+      'My promotion to Associate Vice President in 2016 brought responsibility to monitor all the activites across the Product Development Organization for T24 transact and wealth suite - TAP, TDS and TTI. The timing made capital descipline particularly tangible. We needed to distinguish work necessary to maintain a useful environment. I implemented the new concept for the Product Security team, Secure Development Methodology. I also implemented end to end Information Security Management System for the United Kingdom, Australia, US and India.',
+      'Since 2019, I am working in eNoah as a CISO and a Head of Information Security. The company is was a family controlled, with a substantial History in its local markets and properties whose significance went beyond their financial contribution. My task is to strengthen Information Security activities, operating management of the organization. I worked with asset facilities and project teams to showcase a consistent growth of the organization. My role required a clear understanding of the decisions delegated to management and those reserved for the board and shareholders.',
+      'I could bring an independent professional perspective to a proposal without describing my executive seat as independent. Trust developed through the quality of the account I provided, particularly when the recommendation concerned an asset with personal importance to the owners.',
+      'The portfolio decisions since then have reinforced the value of looking beyond completion. After twenty five years in IT software and solutions, I still consider everyday as a new opportunity to learn new things and enhance my potential in all the way possible.',
+    ],
+  },
   philosophy: {
     eyebrow: 'Leadership Philosophy',
     heading: 'Principled Judgment in Practice.',
