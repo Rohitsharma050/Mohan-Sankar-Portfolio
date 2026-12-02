@@ -2,8 +2,7 @@ import SectionHeading from '../../components/SectionHeading'
 import { EXPERIENCE_PAGE_CONTENT } from '../../data/portfolioContent'
 
 /**
- * Visually distinct section presenting concurrent contract and part-time audit engagements
- * separate from full-time employment history.
+ * Concurrent external audit engagements presented on Soft Sage background.
  */
 export default function ConcurrentEngagements() {
   const { eyebrow, heading, description, items } =
@@ -12,7 +11,7 @@ export default function ConcurrentEngagements() {
   return (
     <section
       id="additional-engagements"
-      className="bg-alabaster py-20 sm:py-24 lg:py-28"
+      className="border-y border-border-beige bg-sage py-20 sm:py-24 lg:py-28"
     >
       <div className="mx-auto max-w-6xl px-6 sm:px-8 lg:px-12">
         <SectionHeading
@@ -25,28 +24,28 @@ export default function ConcurrentEngagements() {
           {items.map((engagement) => (
             <article
               key={engagement.organization}
-              className="border border-hairline border-t-2 border-t-bronze bg-pure p-7 sm:p-8"
+              className="border border-border-beige border-t-2 border-t-gold bg-pure p-7 sm:p-8"
             >
-              <p className="text-[11px] font-semibold tracking-[0.16em] text-bronze uppercase">
+              <p className="text-[11px] font-semibold tracking-[0.16em] text-olive uppercase">
                 {engagement.duration}
               </p>
 
-              <h3 className="mt-3 font-serif text-2xl leading-snug font-medium text-obsidian sm:text-[1.625rem]">
+              <h3 className="mt-3 font-serif text-2xl leading-snug font-medium text-forest sm:text-[1.625rem]">
                 {engagement.organization}
               </h3>
 
-              <p className="mt-1.5 text-sm font-semibold tracking-[0.04em] text-slate-ink uppercase">
+              <p className="mt-1.5 text-sm font-semibold tracking-[0.04em] text-olive uppercase">
                 {engagement.role}
               </p>
 
-              <ul className="mt-5 space-y-2.5 border-t border-hairline pt-5">
+              <ul className="mt-5 space-y-2.5 border-t border-border-beige pt-5">
                 {engagement.highlights.map((point) => (
                   <li
                     key={point}
-                    className="flex items-baseline gap-3 text-[0.9375rem] leading-[1.65] text-slate-ink"
+                    className="flex items-baseline gap-3 text-[0.9375rem] leading-[1.65] text-charcoal"
                   >
                     <span
-                      className="mt-2.5 h-px w-3 shrink-0 self-start bg-bronze"
+                      className="mt-2.5 h-px w-3 shrink-0 self-start bg-gold"
                       aria-hidden="true"
                     />
                     <span>{point}</span>

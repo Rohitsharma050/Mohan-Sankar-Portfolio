@@ -126,20 +126,20 @@ export default function ContactForm() {
   }
 
   const inputBaseClass =
-    'mt-2 block w-full rounded-[2px] border bg-ivory/60 px-4 py-3 text-[0.9375rem] text-obsidian placeholder:text-slate-ink/45 transition-colors duration-200 focus:bg-pure focus:outline-none focus:ring-1'
+    'mt-2 block w-full rounded-[2px] border bg-cream/75 px-4 py-3 text-[0.9375rem] text-charcoal placeholder:text-olive-muted/80 transition-colors duration-200 focus:bg-pure focus:outline-none focus:ring-1'
 
   const getFieldBorderClass = (fieldName) =>
     touched[fieldName] && errors[fieldName]
-      ? 'border-bronze focus:border-bronze focus:ring-bronze'
-      : 'border-hairline focus:border-bronze focus:ring-bronze'
+      ? 'border-gold focus:border-olive focus:ring-olive'
+      : 'border-border-beige focus:border-olive focus:ring-olive'
 
   return (
-    <div className="border border-hairline border-t-2 border-t-bronze bg-pure p-7 sm:p-10">
+    <div className="border border-border-beige border-t-2 border-t-gold bg-pure p-7 sm:p-10">
       <div>
-        <p className="text-[11px] font-semibold tracking-[0.18em] text-bronze uppercase">
+        <p className="text-[11px] font-semibold tracking-[0.18em] text-olive uppercase">
           {eyebrow}
         </p>
-        <h2 className="mt-2 font-serif text-3xl leading-tight font-medium text-obsidian">
+        <h2 className="mt-2 font-serif text-3xl leading-tight font-medium text-forest">
           {heading}
         </h2>
       </div>
@@ -150,9 +150,9 @@ export default function ContactForm() {
           <div>
             <label
               htmlFor="contact-full-name"
-              className="block text-xs font-semibold tracking-[0.14em] text-obsidian uppercase"
+              className="block text-xs font-semibold tracking-[0.14em] text-forest uppercase"
             >
-              Full Name <span className="text-bronze" aria-hidden="true">*</span>
+              Full Name <span className="text-olive" aria-hidden="true">*</span>
               <span className="sr-only"> (required)</span>
             </label>
             <input
@@ -177,7 +177,7 @@ export default function ContactForm() {
               <p
                 id="contact-full-name-error"
                 role="alert"
-                className="mt-2 flex items-center gap-1.5 text-xs font-medium text-bronze"
+                className="mt-2 flex items-center gap-1.5 text-xs font-medium text-olive"
               >
                 <AlertCircle className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
                 <span>{errors.fullName}</span>
@@ -189,9 +189,9 @@ export default function ContactForm() {
           <div>
             <label
               htmlFor="contact-email"
-              className="block text-xs font-semibold tracking-[0.14em] text-obsidian uppercase"
+              className="block text-xs font-semibold tracking-[0.14em] text-forest uppercase"
             >
-              Email Address <span className="text-bronze" aria-hidden="true">*</span>
+              Email Address <span className="text-olive" aria-hidden="true">*</span>
               <span className="sr-only"> (required)</span>
             </label>
             <input
@@ -216,7 +216,7 @@ export default function ContactForm() {
               <p
                 id="contact-email-error"
                 role="alert"
-                className="mt-2 flex items-center gap-1.5 text-xs font-medium text-bronze"
+                className="mt-2 flex items-center gap-1.5 text-xs font-medium text-olive"
               >
                 <AlertCircle className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
                 <span>{errors.email}</span>
@@ -229,9 +229,9 @@ export default function ContactForm() {
         <div>
           <label
             htmlFor="contact-subject"
-            className="block text-xs font-semibold tracking-[0.14em] text-obsidian uppercase"
+            className="block text-xs font-semibold tracking-[0.14em] text-forest uppercase"
           >
-            Subject <span className="text-bronze" aria-hidden="true">*</span>
+            Subject <span className="text-olive" aria-hidden="true">*</span>
             <span className="sr-only"> (required)</span>
           </label>
           <input
@@ -255,7 +255,7 @@ export default function ContactForm() {
             <p
               id="contact-subject-error"
               role="alert"
-              className="mt-2 flex items-center gap-1.5 text-xs font-medium text-bronze"
+              className="mt-2 flex items-center gap-1.5 text-xs font-medium text-olive"
             >
               <AlertCircle className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
               <span>{errors.subject}</span>
@@ -267,9 +267,9 @@ export default function ContactForm() {
         <div>
           <label
             htmlFor="contact-message"
-            className="block text-xs font-semibold tracking-[0.14em] text-obsidian uppercase"
+            className="block text-xs font-semibold tracking-[0.14em] text-forest uppercase"
           >
-            Message <span className="text-bronze" aria-hidden="true">*</span>
+            Message <span className="text-olive" aria-hidden="true">*</span>
             <span className="sr-only"> (required)</span>
           </label>
           <textarea
@@ -293,7 +293,7 @@ export default function ContactForm() {
             <p
               id="contact-message-error"
               role="alert"
-              className="mt-2 flex items-center gap-1.5 text-xs font-medium text-bronze"
+              className="mt-2 flex items-center gap-1.5 text-xs font-medium text-olive"
             >
               <AlertCircle className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
               <span>{errors.message}</span>
@@ -304,10 +304,10 @@ export default function ContactForm() {
         {submissionState === 'submitted' && (
           <div
             role="status"
-            className="border border-bronze/45 bg-alabaster px-5 py-4 text-sm leading-[1.7] text-obsidian"
+            className="border border-gold/55 bg-sage px-5 py-4 text-sm leading-[1.7] text-forest"
           >
-            <p className="font-semibold text-obsidian">Message Received</p>
-            <p className="mt-1 text-[0.875rem] text-slate-ink">
+            <p className="font-semibold text-forest">Message Received</p>
+            <p className="mt-1 text-[0.875rem] text-charcoal">
               Thank you for reaching out. I will review your note and respond thoughtfully.
             </p>
           </div>
@@ -317,7 +317,7 @@ export default function ContactForm() {
           <button
             type="submit"
             disabled={!deliveryConfigured}
-            className="inline-flex items-center justify-center rounded-[2px] border border-obsidian bg-obsidian px-7 py-3.5 text-xs font-semibold tracking-[0.14em] text-pure uppercase transition-colors duration-200 hover:border-bronze hover:bg-bronze focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-bronze disabled:cursor-not-allowed disabled:opacity-50"
+            className="inline-flex items-center justify-center rounded-[2px] border border-olive bg-olive px-7 py-3.5 text-xs font-semibold tracking-[0.14em] text-pure uppercase transition-colors duration-200 hover:border-forest hover:bg-forest focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-olive disabled:cursor-not-allowed disabled:opacity-50"
           >
             Send Message
           </button>
@@ -330,7 +330,7 @@ export default function ContactForm() {
             <button
               type="button"
               onClick={handleReset}
-              className="inline-flex items-center justify-center rounded-[2px] border border-hairline bg-pure px-5 py-3.5 text-xs font-semibold tracking-[0.14em] text-slate-ink uppercase transition-colors duration-200 hover:border-bronze hover:text-obsidian focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-bronze"
+              className="inline-flex items-center justify-center rounded-[2px] border border-border-beige bg-pure px-5 py-3.5 text-xs font-semibold tracking-[0.14em] text-charcoal uppercase transition-colors duration-200 hover:border-olive hover:text-forest focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-olive"
             >
               Clear Form
             </button>

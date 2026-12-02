@@ -7,8 +7,7 @@ import {
 } from '../../data/insightsContent'
 
 /**
- * Prominent editorial feature showcasing the lead essay alongside an abstract
- * typographic plate without fabricated photography.
+ * Prominent editorial feature presented inside a Deep Forest Olive showcase band.
  */
 export default function FeaturedArticle() {
   const featured = INSIGHTS_ARTICLES.find((item) => item.featured) || INSIGHTS_ARTICLES[0]
@@ -17,36 +16,36 @@ export default function FeaturedArticle() {
   return (
     <section
       id="featured-essay"
-      className="border-y border-hairline bg-ivory py-16 sm:py-20 lg:py-24"
+      className="bg-forest py-16 sm:py-20 lg:py-24"
     >
       <div className="mx-auto max-w-6xl px-6 sm:px-8 lg:px-12">
-        <div className="grid items-center gap-10 border border-hairline bg-pure p-7 sm:p-10 lg:grid-cols-12 lg:gap-12 lg:p-12">
+        <div className="grid items-center gap-10 border border-gold/40 bg-cream p-7 sm:p-10 lg:grid-cols-12 lg:gap-12 lg:p-12">
           {/* Left Column — Featured Details */}
           <div className="lg:col-span-7">
             <div className="flex flex-wrap items-center gap-3">
-              <span className="border border-taupe bg-alabaster px-3 py-1 text-[10.5px] font-semibold tracking-[0.16em] text-bronze uppercase">
+              <span className="border border-olive/30 bg-sage px-3 py-1 text-[10.5px] font-semibold tracking-[0.16em] text-forest uppercase">
                 {INSIGHTS_LANDING_CONTENT.featuredLabel}
               </span>
-              <span className="text-[11px] font-semibold tracking-[0.16em] text-slate-ink/75 uppercase">
+              <span className="text-[11px] font-semibold tracking-[0.16em] text-olive uppercase">
                 {featured.category}
               </span>
             </div>
 
-            <h2 className="mt-5 font-serif text-3xl leading-[1.14] font-medium tracking-[-0.015em] text-obsidian sm:text-4xl">
+            <h2 className="mt-5 font-serif text-3xl leading-[1.14] font-medium tracking-[-0.015em] text-forest sm:text-4xl">
               <Link
                 to={featured.path}
-                className="transition-colors duration-200 hover:text-bronze"
+                className="transition-colors duration-200 hover:text-olive"
               >
                 {featured.title}
               </Link>
             </h2>
 
-            <p className="mt-4 max-w-[58ch] text-base leading-[1.8] text-slate-ink">
+            <p className="mt-4 max-w-[58ch] text-base leading-[1.8] text-charcoal">
               {featured.excerpt}
             </p>
 
-            <div className="mt-6 flex flex-wrap items-center gap-4 text-xs tracking-[0.06em] text-slate-ink/75">
-              <span className="font-medium text-obsidian">{featured.author}</span>
+            <div className="mt-6 flex flex-wrap items-center gap-4 text-xs tracking-[0.06em] text-olive">
+              <span className="font-semibold text-forest">{featured.author}</span>
               <span aria-hidden="true">&bull;</span>
               <span>{featured.readingTime}</span>
             </div>
@@ -66,25 +65,25 @@ export default function FeaturedArticle() {
           <aside className="relative lg:col-span-5">
             <div
               aria-hidden="true"
-              className="pointer-events-none absolute -top-4 -right-4 h-32 w-32 rounded-full bg-taupe/50"
+              className="pointer-events-none absolute -top-4 -right-4 h-32 w-32 rounded-full bg-olive/20"
             />
-            <div className="relative border border-hairline border-t-2 border-t-bronze bg-ivory p-7 sm:p-9">
-              <div className="flex items-center justify-between border-b border-hairline pb-4">
-                <span className="font-serif text-2xl font-medium text-bronze">
+            <div className="relative border border-border-beige border-t-2 border-t-gold bg-sage p-7 sm:p-9">
+              <div className="flex items-center justify-between border-b border-border-beige pb-4">
+                <span className="font-serif text-2xl font-medium text-forest">
                   {featured.id}
                 </span>
-                <span className="text-[10.5px] font-semibold tracking-[0.16em] text-bronze/85 uppercase">
+                <span className="text-[10.5px] font-semibold tracking-[0.16em] text-olive uppercase">
                   {featured.readingTime}
                 </span>
               </div>
 
-              <blockquote className="mt-6 font-serif text-2xl leading-[1.45] font-medium text-obsidian italic sm:text-[1.625rem]">
+              <blockquote className="mt-6 font-serif text-2xl leading-[1.45] font-medium text-forest italic sm:text-[1.625rem]">
                 &ldquo;{featured.pullQuote}&rdquo;
               </blockquote>
 
-              <div className="mt-6 flex items-center gap-3 border-t border-hairline pt-4">
-                <span className="h-px w-6 bg-bronze/60" aria-hidden="true" />
-                <span className="text-[11px] font-medium tracking-[0.14em] text-bronze uppercase">
+              <div className="mt-6 flex items-center gap-3 border-t border-border-beige pt-4">
+                <span className="h-px w-6 bg-gold" aria-hidden="true" />
+                <span className="text-[11px] font-medium tracking-[0.14em] text-olive uppercase">
                   {featured.author}
                 </span>
               </div>

@@ -32,10 +32,10 @@ export default function ReadingProgress() {
   return (
     <div
       aria-hidden="true"
-      className="sticky top-20 z-40 h-[2px] w-full bg-hairline/70"
+      className="sticky top-20 z-40 h-[2px] w-full bg-border-beige/80"
     >
       <div
-        className="h-full bg-bronze transition-[width] duration-150 ease-out"
+        className="h-full bg-olive transition-[width] duration-150 ease-out"
         style={{ width: `${progress}%` }}
       />
     </div>

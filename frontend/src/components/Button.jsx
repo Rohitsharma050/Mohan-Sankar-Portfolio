@@ -2,16 +2,22 @@ import { Link } from 'react-router-dom'
 
 const VARIANT_CLASSES = {
   primary:
-    'bg-obsidian text-pure border border-obsidian hover:bg-bronze hover:border-bronze',
+    'bg-olive text-pure border border-olive hover:bg-forest hover:border-forest',
   secondary:
-    'bg-pure text-obsidian border border-hairline hover:border-bronze hover:text-bronze',
+    'bg-ivory text-olive border border-olive hover:bg-sage hover:text-forest hover:border-forest',
+  'primary-dark':
+    'bg-olive text-pure border border-gold/45 hover:bg-forest-deep hover:border-gold',
+  'secondary-dark':
+    'bg-transparent text-ivory border border-gold/60 hover:bg-forest-deep hover:border-gold',
   subtle:
-    'bg-transparent text-obsidian border-b border-bronze/50 rounded-none px-0 py-1 hover:border-bronze hover:text-bronze',
+    'bg-transparent text-olive border-b border-gold/70 rounded-none px-0 py-1 hover:border-forest hover:text-forest',
+  'subtle-dark':
+    'bg-transparent text-ivory border-b border-gold/70 rounded-none px-0 py-1 hover:border-gold hover:text-gold',
 }
 
 /**
  * Reusable editorial button supporting React Router navigation, anchor links,
- * and native button actions with restrained transitions.
+ * and native button actions across light and dark Olive Heritage bands.
  */
 export default function Button({
   to,
@@ -22,10 +28,10 @@ export default function Button({
   children,
   ...props
 }) {
-  const baseClasses =
-    variant === 'subtle'
-      ? 'inline-flex items-center gap-2.5 text-xs font-semibold tracking-[0.14em] uppercase transition-colors duration-200 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-bronze'
-      : 'inline-flex items-center justify-center gap-3 rounded-[2px] px-6 py-3.5 text-xs font-semibold tracking-[0.14em] uppercase transition-colors duration-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-bronze'
+  const isSubtle = variant === 'subtle' || variant === 'subtle-dark'
+  const baseClasses = isSubtle
+    ? 'inline-flex items-center gap-2.5 text-xs font-semibold tracking-[0.14em] uppercase transition-colors duration-200 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-olive'
+    : 'inline-flex items-center justify-center gap-3 rounded-[2px] px-6 py-3.5 text-xs font-semibold tracking-[0.14em] uppercase transition-colors duration-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-olive'
 
   const combinedClasses = `${baseClasses} ${VARIANT_CLASSES[variant] || VARIANT_CLASSES.primary} ${className}`.trim()
 

@@ -11,8 +11,8 @@ import usePageMeta from '../hooks/usePageMeta'
 import NotFound from './NotFound'
 
 /**
- * Editorial digital-magazine article reader page with reading progress,
- * selective sentence highlighting, and previous/next essay navigation.
+ * Editorial digital-magazine article reader page styled in Warm Ivory,
+ * Soft Cream, Deep Forest Olive titles, Olive Green links, and Champagne Gold accents.
  */
 export default function ArticleDetail() {
   const { slug } = useParams()
@@ -53,11 +53,11 @@ export default function ArticleDetail() {
       <ReadingProgress />
 
       {/* Article Header */}
-      <header className="bg-alabaster pt-10 pb-12 sm:pt-14 sm:pb-16">
+      <header className="bg-ivory pt-10 pb-12 sm:pt-14 sm:pb-16">
         <div className="mx-auto max-w-4xl px-6 sm:px-8 lg:px-12">
           <Link
             to="/insights"
-            className="group inline-flex items-center gap-2 text-xs font-semibold tracking-[0.15em] text-bronze uppercase transition-colors duration-200 hover:text-obsidian"
+            className="group inline-flex items-center gap-2 text-xs font-semibold tracking-[0.15em] text-olive uppercase transition-colors duration-200 hover:text-forest"
           >
             <ArrowLeft
               className="h-3.5 w-3.5 transition-transform duration-200 group-hover:-translate-x-1"
@@ -71,38 +71,38 @@ export default function ArticleDetail() {
               Pending: Official publication dates and final editorial approval status.
               Removed temporary status label from UI: article.status
           */}
-          <p className="mt-8 text-xs font-semibold tracking-[0.18em] text-bronze uppercase">
+          <p className="mt-8 text-xs font-semibold tracking-[0.18em] text-olive uppercase">
             {article.category}
           </p>
 
-          <h1 className="mt-4 font-serif text-3xl leading-[1.12] font-medium tracking-[-0.02em] text-obsidian sm:text-5xl lg:text-[3.35rem]">
+          <h1 className="mt-4 font-serif text-3xl leading-[1.12] font-medium tracking-[-0.02em] text-forest sm:text-5xl lg:text-[3.35rem]">
             {article.title}
           </h1>
 
-          <p className="mt-5 max-w-[60ch] font-serif text-xl leading-[1.45] text-bronze italic sm:text-2xl">
+          <p className="mt-5 max-w-[60ch] font-serif text-xl leading-[1.45] text-charcoal italic sm:text-2xl">
             {article.subtitle}
           </p>
 
-          <div className="mt-8 flex flex-wrap items-center justify-between gap-4 border-y border-hairline py-4 text-xs tracking-[0.06em] text-slate-ink/80">
+          <div className="mt-8 flex flex-wrap items-center justify-between gap-4 border-y border-gold/45 py-4 text-xs tracking-[0.06em] text-charcoal/85">
             <div className="flex flex-wrap items-center gap-3">
-              <span className="font-semibold text-obsidian">{article.author}</span>
+              <span className="font-semibold text-forest">{article.author}</span>
               <span aria-hidden="true">&bull;</span>
-              <span>{article.readingTime}</span>
+              <span className="text-olive">{article.readingTime}</span>
             </div>
 
             <button
               type="button"
               onClick={handleCopyLink}
-              className="inline-flex items-center gap-2 border border-hairline bg-pure px-3.5 py-1.5 text-[11px] font-semibold tracking-[0.12em] text-obsidian uppercase transition-colors duration-200 hover:border-bronze hover:text-bronze"
+              className="inline-flex items-center gap-2 border border-border-beige bg-pure px-3.5 py-1.5 text-[11px] font-semibold tracking-[0.12em] text-forest uppercase transition-colors duration-200 hover:border-olive hover:text-olive"
             >
               {copied ? (
                 <>
-                  <Check className="h-3.5 w-3.5 text-bronze" aria-hidden="true" />
+                  <Check className="h-3.5 w-3.5 text-olive" aria-hidden="true" />
                   <span>Link Copied</span>
                 </>
               ) : (
                 <>
-                  <Link2 className="h-3.5 w-3.5 text-bronze" aria-hidden="true" />
+                  <Link2 className="h-3.5 w-3.5 text-olive" aria-hidden="true" />
                   <span>Copy Link</span>
                 </>
               )}
@@ -112,7 +112,7 @@ export default function ArticleDetail() {
       </header>
 
       {/* Article Body */}
-      <section className="border-b border-hairline bg-ivory py-14 sm:py-20">
+      <section className="border-b border-border-beige bg-cream py-14 sm:py-20">
         <article className="mx-auto max-w-4xl px-6 sm:px-8 lg:px-12">
           <div className="mx-auto max-w-[66ch] space-y-6 sm:space-y-7">
             {article.paragraphs.map((paragraph, index) => {
@@ -123,7 +123,7 @@ export default function ArticleDetail() {
                 return (
                   <p
                     key={index}
-                    className="my-2 border-l-2 border-bronze py-1 pl-5 font-serif text-[1.375rem] leading-[1.52] font-medium text-obsidian sm:pl-6 sm:text-[1.5625rem]"
+                    className="my-2 border-l-2 border-gold py-1 pl-5 font-serif text-[1.375rem] leading-[1.52] font-medium text-forest sm:pl-6 sm:text-[1.5625rem]"
                   >
                     {paragraph}
                   </p>
@@ -133,7 +133,7 @@ export default function ArticleDetail() {
               return (
                 <p
                   key={index}
-                  className="text-[1.0625rem] leading-[1.88] text-slate-ink sm:text-[1.125rem]"
+                  className="text-[1.0625rem] leading-[1.88] text-charcoal sm:text-[1.125rem]"
                 >
                   {paragraph}
                 </p>
@@ -144,66 +144,66 @@ export default function ArticleDetail() {
       </section>
 
       {/* Previous / Next Article Navigation & Contact CTA */}
-      <section className="bg-alabaster py-16 sm:py-20">
+      <section className="bg-ivory py-16 sm:py-20">
         <div className="mx-auto max-w-4xl px-6 sm:px-8 lg:px-12">
           <nav
             aria-label="Article Navigation"
             className="grid gap-6 md:grid-cols-2"
           >
-            <div className="border border-hairline bg-pure p-6">
+            <div className="border border-border-beige bg-pure p-6">
               {previousArticle ? (
                 <Link to={previousArticle.path} className="group block">
-                  <span className="inline-flex items-center gap-2 text-[11px] font-semibold tracking-[0.16em] text-bronze uppercase">
+                  <span className="inline-flex items-center gap-2 text-[11px] font-semibold tracking-[0.16em] text-olive uppercase">
                     <ArrowLeft
                       className="h-3.5 w-3.5 transition-transform duration-200 group-hover:-translate-x-1"
                       aria-hidden="true"
                     />
                     <span>Previous Essay</span>
                   </span>
-                  <p className="mt-2.5 font-serif text-xl leading-snug font-medium text-obsidian transition-colors duration-200 group-hover:text-bronze">
+                  <p className="mt-2.5 font-serif text-xl leading-snug font-medium text-forest transition-colors duration-200 group-hover:text-olive">
                     {previousArticle.title}
                   </p>
                 </Link>
               ) : (
                 <Link to="/insights" className="group block">
-                  <span className="inline-flex items-center gap-2 text-[11px] font-semibold tracking-[0.16em] text-bronze uppercase">
+                  <span className="inline-flex items-center gap-2 text-[11px] font-semibold tracking-[0.16em] text-olive uppercase">
                     <ArrowLeft
                       className="h-3.5 w-3.5 transition-transform duration-200 group-hover:-translate-x-1"
                       aria-hidden="true"
                     />
                     <span>Insights Index</span>
                   </span>
-                  <p className="mt-2.5 font-serif text-xl leading-snug font-medium text-obsidian transition-colors duration-200 group-hover:text-bronze">
+                  <p className="mt-2.5 font-serif text-xl leading-snug font-medium text-forest transition-colors duration-200 group-hover:text-olive">
                     Return to All Perspectives
                   </p>
                 </Link>
               )}
             </div>
 
-            <div className="border border-hairline bg-pure p-6 md:text-right">
+            <div className="border border-border-beige bg-pure p-6 md:text-right">
               {nextArticle ? (
                 <Link to={nextArticle.path} className="group block">
-                  <span className="inline-flex items-center gap-2 text-[11px] font-semibold tracking-[0.16em] text-bronze uppercase md:justify-end">
+                  <span className="inline-flex items-center gap-2 text-[11px] font-semibold tracking-[0.16em] text-olive uppercase md:justify-end">
                     <span>Next Essay</span>
                     <ArrowRight
                       className="h-3.5 w-3.5 transition-transform duration-200 group-hover:translate-x-1"
                       aria-hidden="true"
                     />
                   </span>
-                  <p className="mt-2.5 font-serif text-xl leading-snug font-medium text-obsidian transition-colors duration-200 group-hover:text-bronze">
+                  <p className="mt-2.5 font-serif text-xl leading-snug font-medium text-forest transition-colors duration-200 group-hover:text-olive">
                     {nextArticle.title}
                   </p>
                 </Link>
               ) : (
                 <Link to="/insights" className="group block">
-                  <span className="inline-flex items-center gap-2 text-[11px] font-semibold tracking-[0.16em] text-bronze uppercase md:justify-end">
+                  <span className="inline-flex items-center gap-2 text-[11px] font-semibold tracking-[0.16em] text-olive uppercase md:justify-end">
                     <span>Insights Index</span>
                     <ArrowRight
                       className="h-3.5 w-3.5 transition-transform duration-200 group-hover:translate-x-1"
                       aria-hidden="true"
                     />
                   </span>
-                  <p className="mt-2.5 font-serif text-xl leading-snug font-medium text-obsidian transition-colors duration-200 group-hover:text-bronze">
+                  <p className="mt-2.5 font-serif text-xl leading-snug font-medium text-forest transition-colors duration-200 group-hover:text-olive">
                     Return to All Perspectives
                   </p>
                 </Link>
@@ -212,21 +212,21 @@ export default function ArticleDetail() {
           </nav>
 
           {/* Closing Contact CTA */}
-          <div className="mt-10 flex flex-col justify-between gap-6 border border-hairline border-l-2 border-l-bronze bg-pure p-8 sm:flex-row sm:items-center sm:p-10">
+          <div className="mt-10 flex flex-col justify-between gap-6 border border-gold/40 border-l-2 border-l-gold bg-forest p-8 sm:flex-row sm:items-center sm:p-10">
             <div className="max-w-xl">
-              <p className="text-xs font-semibold tracking-[0.2em] text-bronze uppercase">
+              <p className="text-xs font-semibold tracking-[0.2em] text-gold uppercase">
                 Executive Dialogue
               </p>
-              <h2 className="mt-2 font-serif text-2xl leading-snug font-medium text-obsidian sm:text-3xl">
+              <h2 className="mt-2 font-serif text-2xl leading-snug font-medium text-ivory sm:text-3xl">
                 Let&apos;s Start a Meaningful Conversation.
               </h2>
-              <p className="mt-2 text-sm leading-[1.7] text-slate-ink">
+              <p className="mt-2 text-sm leading-[1.7] text-sage-muted">
                 If these reflections resonate with your organization&apos;s leadership, security, or quality priorities, I welcome the opportunity to connect.
               </p>
             </div>
 
             <div className="shrink-0">
-              <Button to="/contact" variant="primary" className="group">
+              <Button to="/contact" variant="primary-dark" className="group">
                 <span>Let&apos;s Connect</span>
                 <ArrowRight
                   className="h-3.5 w-3.5 transition-transform duration-200 group-hover:translate-x-1"

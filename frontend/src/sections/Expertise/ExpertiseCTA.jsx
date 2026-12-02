@@ -3,24 +3,24 @@ import Button from '../../components/Button'
 import { EXPERTISE_PAGE_CONTENT } from '../../data/portfolioContent'
 
 /**
- * Closing call-to-action on the Expertise page linking to Experience and Contact.
+ * Closing call-to-action on the Expertise page on Soft Sage background.
  */
 export default function ExpertiseCTA() {
   const { eyebrow, heading, description, primaryAction, secondaryAction } =
     EXPERTISE_PAGE_CONTENT.cta
 
   return (
-    <section className="bg-alabaster py-20 sm:py-24">
+    <section className="border-t border-border-beige bg-sage py-20 sm:py-24">
       <div className="mx-auto max-w-6xl px-6 sm:px-8 lg:px-12">
-        <div className="border border-hairline border-l-2 border-l-bronze bg-pure p-8 sm:p-12 lg:p-14">
+        <div className="border border-border-beige border-l-2 border-l-gold bg-pure p-8 sm:p-12 lg:p-14">
           <div className="max-w-3xl">
-            <p className="text-xs font-semibold tracking-[0.2em] text-bronze uppercase">
+            <p className="text-xs font-semibold tracking-[0.2em] text-olive uppercase">
               {eyebrow}
             </p>
-            <h2 className="mt-3 font-serif text-3xl leading-[1.15] font-medium tracking-[-0.015em] text-obsidian sm:text-4xl">
+            <h2 className="mt-3 font-serif text-3xl leading-[1.15] font-medium tracking-[-0.015em] text-forest sm:text-4xl">
               {heading}
             </h2>
-            <p className="mt-4 max-w-[58ch] text-base leading-[1.75] text-slate-ink">
+            <p className="mt-4 max-w-[58ch] text-base leading-[1.75] text-charcoal">
               {description}
             </p>
           </div>

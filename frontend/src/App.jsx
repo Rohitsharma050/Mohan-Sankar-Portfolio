@@ -25,7 +25,7 @@ function ScrollToTop() {
 
 export default function App() {
   return (
-    <div id="top" className="flex min-h-screen flex-col bg-alabaster text-slate-ink">
+    <div id="top" className="flex min-h-screen flex-col bg-ivory text-charcoal">
       <ScrollToTop />
       <Navbar />
       <main className="flex-1">

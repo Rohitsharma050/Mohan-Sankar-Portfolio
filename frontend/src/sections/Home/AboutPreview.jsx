@@ -13,7 +13,7 @@ export default function AboutPreview() {
   return (
     <section
       id="about-preview"
-      className="border-y border-hairline bg-ivory py-20 sm:py-24 lg:py-28"
+      className="border-b border-border-beige bg-ivory py-20 sm:py-24 lg:py-28"
     >
       <div className="mx-auto max-w-6xl px-6 sm:px-8 lg:px-12">
         <div className="grid items-start gap-12 lg:grid-cols-12 lg:gap-14">
@@ -21,7 +21,7 @@ export default function AboutPreview() {
           <div className="lg:col-span-7">
             <SectionHeading title={eyebrow} supportingHeading={heading} />
 
-            <div className="mt-7 max-w-[60ch] space-y-5 text-base leading-[1.82] text-slate-ink sm:text-[1.0625rem]">
+            <div className="mt-7 max-w-[60ch] space-y-5 text-base leading-[1.82] text-charcoal sm:text-[1.0625rem]">
               {summaryParagraphs.map((paragraph, index) => (
                 <p key={index}>{paragraph}</p>
               ))}
@@ -40,18 +40,18 @@ export default function AboutPreview() {
 
           {/* Right column — Editorial credential summary ledger */}
           <aside className="lg:col-span-5 lg:pt-2">
-            <div className="border border-hairline border-t-2 border-t-bronze bg-pure p-7 sm:p-8">
-              <p className="text-[11px] font-semibold tracking-[0.18em] text-bronze uppercase">
+            <div className="border border-border-beige border-t-2 border-t-gold bg-pure p-7 sm:p-8">
+              <p className="text-[11px] font-semibold tracking-[0.18em] text-olive uppercase">
                 Executive Snapshot
               </p>
 
-              <dl className="mt-6 divide-y divide-hairline">
+              <dl className="mt-6 divide-y divide-border-beige">
                 {credentials.map((item) => (
                   <div key={item.label} className="py-4 first:pt-0 last:pb-0">
-                    <dt className="text-[11px] font-medium tracking-[0.14em] text-slate-ink/75 uppercase">
+                    <dt className="text-[11px] font-medium tracking-[0.14em] text-olive uppercase">
                       {item.label}
                     </dt>
-                    <dd className="mt-1.5 font-serif text-[1.25rem] leading-snug font-medium text-obsidian">
+                    <dd className="mt-1.5 font-serif text-[1.25rem] leading-snug font-medium text-forest">
                       {item.value}
                     </dd>
                   </div>
