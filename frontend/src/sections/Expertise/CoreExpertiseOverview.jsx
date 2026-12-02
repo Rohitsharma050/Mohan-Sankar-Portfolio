@@ -20,21 +20,21 @@ export default function CoreExpertiseOverview() {
           description={description}
         />
 
-        <div className="mt-12 grid gap-px border border-border-beige bg-border-beige md:grid-cols-2 lg:mt-14">
+        <div className="mt-12 grid gap-px border border-border-muted bg-border-muted md:grid-cols-2 lg:mt-14">
           {domains.map((domain) => (
             <article
               key={domain.code}
-              className="flex flex-col justify-between bg-pure p-7 transition-colors duration-200 hover:bg-cream sm:p-9"
+              className="flex flex-col justify-between bg-pure p-7 transition-colors duration-200 hover:bg-porcelain sm:p-9"
             >
               <div>
-                <div className="flex items-baseline justify-between border-b border-border-beige pb-4">
-                  <span className="text-xs font-semibold tracking-[0.2em] text-olive uppercase">
+                <div className="flex items-baseline justify-between border-b border-border-muted pb-4">
+                  <span className="text-xs font-semibold tracking-[0.2em] text-teal uppercase">
                     Domain {domain.code}
                   </span>
-                  <span className="h-px w-8 bg-gold/60" aria-hidden="true" />
+                  <span className="h-px w-8 bg-gold/70" aria-hidden="true" />
                 </div>
 
-                <h3 className="mt-5 font-serif text-2xl leading-snug font-medium text-forest sm:text-[1.625rem]">
+                <h3 className="mt-5 font-serif text-2xl leading-snug font-medium text-heritage sm:text-[1.625rem]">
                   {domain.title}
                 </h3>
 
@@ -42,7 +42,7 @@ export default function CoreExpertiseOverview() {
                   {domain.summary}
                 </p>
 
-                <ul className="mt-5 space-y-2 border-t border-border-beige pt-5">
+                <ul className="mt-5 space-y-2 border-t border-border-muted pt-5">
                   {domain.capabilities.map((capability) => (
                     <li
                       key={capability}

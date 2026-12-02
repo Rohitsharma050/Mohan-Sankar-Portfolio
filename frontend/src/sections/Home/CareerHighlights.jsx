@@ -4,7 +4,7 @@ import SectionHeading from '../../components/SectionHeading'
 import { CAREER_HIGHLIGHTS_CONTENT } from '../../data/portfolioContent'
 
 /**
- * Dark Deep Forest Olive band highlighting selected career milestones and verified impact figures.
+ * Dark Deep Teal band highlighting selected career milestones and verified impact figures.
  */
 export default function CareerHighlights() {
   const { eyebrow, heading, description, impactMetrics, milestones, cta } =
@@ -13,7 +13,7 @@ export default function CareerHighlights() {
   return (
     <section
       id="career-highlights"
-      className="bg-forest py-20 sm:py-24 lg:py-28"
+      className="bg-teal-deep py-20 sm:py-24 lg:py-28"
     >
       <div className="mx-auto max-w-6xl px-6 sm:px-8 lg:px-12">
         <div className="flex flex-col justify-between gap-8 lg:flex-row lg:items-end">
@@ -36,13 +36,13 @@ export default function CareerHighlights() {
         </div>
 
         {/* Verified Impact Strip */}
-        <dl className="mt-12 grid grid-cols-2 gap-6 border-y border-olive/40 bg-forest-deep px-6 py-7 sm:px-8 lg:mt-14 lg:grid-cols-4 lg:gap-8">
+        <dl className="mt-12 grid grid-cols-2 gap-6 border-y border-teal/45 bg-heritage px-6 py-7 sm:px-8 lg:mt-14 lg:grid-cols-4 lg:gap-8">
           {impactMetrics.map((metric) => (
             <div key={metric.label}>
               <dt className="font-serif text-3xl font-medium tracking-[-0.015em] text-gold sm:text-[2.125rem]">
                 {metric.value}
               </dt>
-              <dd className="mt-1.5 text-xs leading-snug font-medium tracking-[0.06em] text-sage-muted uppercase">
+              <dd className="mt-1.5 text-xs leading-snug font-medium tracking-[0.06em] text-light-muted uppercase">
                 {metric.label}
               </dd>
             </div>
@@ -50,23 +50,23 @@ export default function CareerHighlights() {
         </dl>
 
         {/* Organization Leadership Ledger */}
-        <div className="mt-10 divide-y divide-border-beige border border-gold/35 bg-cream">
+        <div className="mt-10 divide-y divide-border-muted border border-gold/40 bg-porcelain">
           {milestones.map((item) => (
             <article
               key={item.organization}
               className="grid gap-4 px-6 py-6 transition-colors duration-200 hover:bg-pure sm:px-8 sm:py-7 md:grid-cols-12 md:items-baseline md:gap-8"
             >
               <div className="md:col-span-4">
-                <h3 className="font-serif text-2xl font-medium text-forest">
+                <h3 className="font-serif text-2xl font-medium text-heritage">
                   {item.organization}
                 </h3>
-                <p className="mt-1 text-[11px] font-semibold tracking-[0.15em] text-olive uppercase">
+                <p className="mt-1 text-[11px] font-semibold tracking-[0.15em] text-teal uppercase">
                   {item.period}
                 </p>
               </div>
 
               <div className="md:col-span-8">
-                <p className="text-sm font-semibold tracking-[0.04em] text-forest uppercase">
+                <p className="text-sm font-semibold tracking-[0.04em] text-heritage uppercase">
                   {item.role}
                 </p>
                 <p className="mt-2 text-[0.9375rem] leading-[1.75] text-charcoal">

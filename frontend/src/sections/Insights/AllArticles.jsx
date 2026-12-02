@@ -7,8 +7,8 @@ import {
 } from '../../data/insightsContent'
 
 /**
- * Editorial index on Warm Ivory listing all three articles with Deep Forest Olive
- * titles, Olive Green categories/links, and Champagne Gold border accents.
+ * Editorial index on Warm Ivory listing all three articles with Deep Heritage Green
+ * titles, Peacock Teal categories/links, and Antique Gold border accents.
  */
 export default function AllArticles() {
   const [leadArticle, ...otherArticles] = INSIGHTS_ARTICLES
@@ -30,19 +30,19 @@ export default function AllArticles() {
 
         {/* Lead Article Row */}
         {leadArticle && (
-          <article className="mt-12 border border-border-beige border-l-2 border-l-gold bg-pure p-7 transition-colors duration-200 hover:border-olive/55 sm:p-9 lg:mt-14">
+          <article className="mt-12 border border-border-muted border-l-2 border-l-gold bg-pure p-7 transition-colors duration-200 hover:border-teal/55 sm:p-9 lg:mt-14">
             <div className="grid gap-6 lg:grid-cols-12 lg:items-center lg:gap-10">
               <div className="lg:col-span-9">
                 <div className="flex flex-wrap items-center gap-3 text-[11px] font-semibold tracking-[0.15em] uppercase">
-                  <span className="text-olive">{leadArticle.category}</span>
-                  <span className="text-border-beige" aria-hidden="true">|</span>
-                  <span className="text-olive-muted">{leadArticle.readingTime}</span>
+                  <span className="text-teal">{leadArticle.category}</span>
+                  <span className="text-border-muted" aria-hidden="true">|</span>
+                  <span className="text-charcoal/75">{leadArticle.readingTime}</span>
                 </div>
 
-                <h3 className="mt-3 font-serif text-2xl leading-snug font-medium text-forest sm:text-[1.875rem]">
+                <h3 className="mt-3 font-serif text-2xl leading-snug font-medium text-heritage sm:text-[1.875rem]">
                   <Link
                     to={leadArticle.path}
-                    className="transition-colors duration-200 hover:text-olive"
+                    className="transition-colors duration-200 hover:text-teal"
                   >
                     {leadArticle.title}
                   </Link>
@@ -56,7 +56,7 @@ export default function AllArticles() {
               <div className="flex items-center lg:col-span-3 lg:justify-end">
                 <Link
                   to={leadArticle.path}
-                  className="group inline-flex items-center gap-2.5 border-b border-gold/70 pb-1 text-xs font-semibold tracking-[0.14em] text-olive uppercase transition-colors duration-200 hover:border-forest hover:text-forest"
+                  className="group inline-flex items-center gap-2.5 border-b border-gold/75 pb-1 text-xs font-semibold tracking-[0.14em] text-teal uppercase transition-colors duration-200 hover:border-heritage hover:text-heritage"
                 >
                   <span>Read Article</span>
                   <ArrowRight
@@ -74,17 +74,17 @@ export default function AllArticles() {
           {otherArticles.map((article) => (
             <article
               key={article.slug}
-              className="flex flex-col justify-between border border-border-beige border-t-2 border-t-gold bg-pure p-7 transition-colors duration-200 hover:border-olive/55 sm:p-8"
+              className="flex flex-col justify-between border border-border-muted border-t-2 border-t-gold bg-pure p-7 transition-colors duration-200 hover:border-teal/55 sm:p-8"
             >
               <div>
-                <p className="text-[11px] font-semibold tracking-[0.15em] text-olive uppercase">
+                <p className="text-[11px] font-semibold tracking-[0.15em] text-teal uppercase">
                   {article.category}
                 </p>
 
-                <h3 className="mt-4 font-serif text-2xl leading-[1.28] font-medium text-forest">
+                <h3 className="mt-4 font-serif text-2xl leading-[1.28] font-medium text-heritage">
                   <Link
                     to={article.path}
-                    className="transition-colors duration-200 hover:text-olive"
+                    className="transition-colors duration-200 hover:text-teal"
                   >
                     {article.title}
                   </Link>
@@ -95,14 +95,14 @@ export default function AllArticles() {
                 </p>
               </div>
 
-              <div className="mt-7 flex items-center justify-between border-t border-border-beige pt-4">
-                <span className="text-[11px] font-medium tracking-[0.12em] text-olive-muted uppercase">
+              <div className="mt-7 flex items-center justify-between border-t border-border-muted pt-4">
+                <span className="text-[11px] font-medium tracking-[0.12em] text-charcoal/75 uppercase">
                   {article.readingTime}
                 </span>
 
                 <Link
                   to={article.path}
-                  className="group inline-flex items-center gap-2 text-xs font-semibold tracking-[0.14em] text-olive uppercase transition-colors duration-200 hover:text-forest"
+                  className="group inline-flex items-center gap-2 text-xs font-semibold tracking-[0.14em] text-teal uppercase transition-colors duration-200 hover:text-heritage"
                 >
                   <span>Read Article</span>
                   <ArrowRight

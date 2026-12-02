@@ -1,43 +1,45 @@
 @import "tailwindcss";
 
 :root {
-  /* Primary Brand Colors */
-  --color-brand-primary: #66734A;
-  --color-brand-dark: #343F2B;
-  --color-brand-forest: #283321;
-  --color-accent-gold: #B49A65;
+  /* Primary Brand & Accent Colors */
+  --color-primary: #176B68;
+  --color-primary-dark: #173F3B;
+  --color-dark-teal: #123C3A;
+  --color-accent-gold: #B08D57;
+  --color-accent-terracotta: #B96F50;
 
   /* Background & Surface Colors */
-  --color-bg-main: #F5F1E8;
-  --color-bg-alt: #FBF9F4;
-  --color-bg-sage: #E4E8DC;
+  --color-bg-main: #F7F3EA;
+  --color-bg-alt: #FCFAF6;
+  --color-bg-sage: #E5ECE5;
   --color-surface: #FFFFFF;
 
   /* Text, Border & Supporting Colors */
-  --color-text-main: #343630;
-  --color-text-muted: #899477;
-  --color-text-light: #F5F1E8;
-  --color-text-light-muted: #D9DFD1;
-  --color-stone: #DCD5C7;
-  --color-border: #E3DDD1;
+  --color-text-main: #343D43;
+  --color-text-muted: #343D43;
+  --color-text-light: #F7F3EA;
+  --color-text-light-muted: #D8E2DC;
+  --color-stone: #DCD3C5;
+  --color-border: #DED8CE;
+  --color-error: #B96F50;
 }
 
 @theme {
-  --color-ivory: #F5F1E8;
-  --color-cream: #FBF9F4;
-  --color-sage: #E4E8DC;
+  --color-teal: #176B68;
+  --color-teal-deep: #123C3A;
+  --color-heritage: #173F3B;
+  --color-gold: #B08D57;
+  --color-terracotta: #B96F50;
+
+  --color-ivory: #F7F3EA;
+  --color-porcelain: #FCFAF6;
+  --color-sage: #E5ECE5;
   --color-pure: #FFFFFF;
 
-  --color-forest: #343F2B;
-  --color-forest-deep: #283321;
-  --color-olive: #66734A;
-  --color-olive-muted: #899477;
-  --color-gold: #B49A65;
-
-  --color-charcoal: #343630;
-  --color-stone: #DCD5C7;
-  --color-border-beige: #E3DDD1;
-  --color-sage-muted: #D9DFD1;
+  --color-charcoal: #343D43;
+  --color-stone: #DCD3C5;
+  --color-border-muted: #DED8CE;
+  --color-light-muted: #D8E2DC;
 
   --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
   --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;

@@ -2,7 +2,7 @@ import SectionHeading from '../../components/SectionHeading'
 import { EXPERTISE_PAGE_CONTENT } from '../../data/portfolioContent'
 
 /**
- * Structured frameworks, standards, and methodologies ledger on Deep Forest Olive.
+ * Structured frameworks, standards, and methodologies ledger on Deep Teal.
  */
 export default function FrameworksSection() {
   const { eyebrow, heading, description, groups } =
@@ -11,7 +11,7 @@ export default function FrameworksSection() {
   return (
     <section
       id="frameworks-standards"
-      className="bg-forest py-20 sm:py-24 lg:py-28"
+      className="bg-teal-deep py-20 sm:py-24 lg:py-28"
     >
       <div className="mx-auto max-w-6xl px-6 sm:px-8 lg:px-12">
         <SectionHeading
@@ -25,9 +25,9 @@ export default function FrameworksSection() {
           {groups.map((group) => (
             <div
               key={group.category}
-              className="border border-gold/35 border-t-2 border-t-gold bg-cream p-7 sm:p-8"
+              className="border border-gold/40 border-t-2 border-t-gold bg-porcelain p-7 sm:p-8"
             >
-              <h3 className="font-serif text-2xl leading-snug font-medium text-forest">
+              <h3 className="font-serif text-2xl leading-snug font-medium text-heritage">
                 {group.category}
               </h3>
 
@@ -35,10 +35,10 @@ export default function FrameworksSection() {
                 {group.note}
               </p>
 
-              <dl className="mt-6 divide-y divide-border-beige border-t border-border-beige">
+              <dl className="mt-6 divide-y divide-border-muted border-t border-border-muted">
                 {group.items.map((item) => (
                   <div key={item.name} className="py-3.5 last:pb-0">
-                    <dt className="text-sm font-semibold tracking-[0.02em] text-olive">
+                    <dt className="text-sm font-semibold tracking-[0.02em] text-teal">
                       {item.name}
                     </dt>
                     <dd className="mt-1 text-[0.875rem] leading-[1.6] text-charcoal">

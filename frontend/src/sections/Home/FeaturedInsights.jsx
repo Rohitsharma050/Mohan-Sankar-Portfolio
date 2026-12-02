@@ -6,7 +6,7 @@ import { INSIGHTS_ARTICLES } from '../../data/insightsContent'
 import { FEATURED_INSIGHTS_CONTENT } from '../../data/portfolioContent'
 
 /**
- * Dark Deep Forest Olive band presenting real Insights articles on Soft Cream plates.
+ * Dark Deep Heritage Green band presenting real Insights articles on Soft Porcelain plates.
  */
 export default function FeaturedInsights() {
   const { eyebrow, heading, description, cta } = FEATURED_INSIGHTS_CONTENT
@@ -14,7 +14,7 @@ export default function FeaturedInsights() {
   return (
     <section
       id="featured-insights"
-      className="bg-forest py-20 sm:py-24 lg:py-28"
+      className="bg-heritage py-20 sm:py-24 lg:py-28"
     >
       <div className="mx-auto max-w-6xl px-6 sm:px-8 lg:px-12">
         <div className="flex flex-col justify-between gap-8 lg:flex-row lg:items-end">
@@ -40,17 +40,17 @@ export default function FeaturedInsights() {
           {INSIGHTS_ARTICLES.map((article) => (
             <article
               key={article.slug}
-              className="flex flex-col justify-between border border-border-beige border-t-2 border-t-gold bg-cream p-7 transition-colors duration-200 hover:bg-pure"
+              className="flex flex-col justify-between border border-border-muted border-t-2 border-t-gold bg-porcelain p-7 transition-colors duration-200 hover:bg-pure"
             >
               <div>
-                <p className="text-[11px] font-semibold tracking-[0.15em] text-olive uppercase">
+                <p className="text-[11px] font-semibold tracking-[0.15em] text-teal uppercase">
                   {article.category}
                 </p>
 
-                <h3 className="mt-4 font-serif text-[1.375rem] leading-[1.3] font-medium text-forest">
+                <h3 className="mt-4 font-serif text-[1.375rem] leading-[1.3] font-medium text-heritage">
                   <Link
                     to={article.path}
-                    className="transition-colors duration-200 hover:text-olive"
+                    className="transition-colors duration-200 hover:text-teal"
                   >
                     {article.title}
                   </Link>
@@ -61,14 +61,14 @@ export default function FeaturedInsights() {
                 </p>
               </div>
 
-              <div className="mt-6 flex items-center justify-between border-t border-border-beige pt-4">
-                <span className="text-[11px] font-medium tracking-[0.12em] text-olive-muted uppercase">
+              <div className="mt-6 flex items-center justify-between border-t border-border-muted pt-4">
+                <span className="text-[11px] font-medium tracking-[0.12em] text-charcoal/75 uppercase">
                   {article.readingTime}
                 </span>
 
                 <Link
                   to={article.path}
-                  className="group inline-flex items-center gap-2 text-xs font-semibold tracking-[0.14em] text-olive uppercase transition-colors duration-200 hover:text-forest"
+                  className="group inline-flex items-center gap-2 text-xs font-semibold tracking-[0.14em] text-teal uppercase transition-colors duration-200 hover:text-heritage"
                 >
                   <span>Read Article</span>
                   <ArrowRight

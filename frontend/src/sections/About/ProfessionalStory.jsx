@@ -19,7 +19,7 @@ export default function ProfessionalStory() {
             <SectionHeading title={eyebrow} supportingHeading={heading} />
 
             <div className="mt-8 border-l-2 border-gold pl-5">
-              <p className="font-serif text-xl leading-[1.55] text-forest italic sm:text-[1.3125rem]">
+              <p className="font-serif text-xl leading-[1.55] text-heritage italic sm:text-[1.3125rem]">
                 {lead}
               </p>
             </div>
@@ -32,7 +32,7 @@ export default function ProfessionalStory() {
                 key={index}
                 className={
                   index === 0
-                    ? 'font-medium text-forest'
+                    ? 'font-medium text-heritage'
                     : 'text-charcoal'
                 }
               >
@@ -41,7 +41,7 @@ export default function ProfessionalStory() {
             ))}
 
             <div className="pt-3">
-              <div className="h-px w-20 bg-gold/60" aria-hidden="true" />
+              <div className="h-px w-20 bg-gold/70" aria-hidden="true" />
             </div>
           </div>
         </div>

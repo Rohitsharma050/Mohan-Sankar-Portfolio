@@ -11,15 +11,15 @@ export default function ContactCTA() {
   return (
     <section
       id="contact-cta"
-      className="border-t border-border-beige bg-ivory py-20 sm:py-24"
+      className="border-t border-border-muted bg-ivory py-20 sm:py-24"
     >
       <div className="mx-auto max-w-6xl px-6 sm:px-8 lg:px-12">
-        <div className="flex flex-col justify-between gap-8 border border-border-beige border-l-2 border-l-gold bg-pure p-8 sm:p-12 lg:flex-row lg:items-center lg:p-14">
+        <div className="flex flex-col justify-between gap-8 border border-border-muted border-l-2 border-l-gold bg-pure p-8 sm:p-12 lg:flex-row lg:items-center lg:p-14">
           <div className="max-w-2xl">
-            <p className="text-xs font-semibold tracking-[0.2em] text-olive uppercase">
+            <p className="text-xs font-semibold tracking-[0.2em] text-teal uppercase">
               {eyebrow}
             </p>
-            <h2 className="mt-3 font-serif text-3xl leading-[1.15] font-medium tracking-[-0.015em] text-forest sm:text-4xl">
+            <h2 className="mt-3 font-serif text-3xl leading-[1.15] font-medium tracking-[-0.015em] text-heritage sm:text-4xl">
               {heading}
             </h2>
             <p className="mt-4 text-base leading-[1.75] text-charcoal">

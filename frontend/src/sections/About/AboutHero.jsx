@@ -1,19 +1,19 @@
 import { ABOUT_PAGE_CONTENT } from '../../data/portfolioContent'
 
 /**
- * Section A — About Page Hero styled in Deep Forest Olive, Warm Ivory, and Champagne Gold.
+ * Section A — About Page Hero styled in Deep Heritage Green, Warm Ivory, and Antique Gold.
  */
 export default function AboutHero() {
   const { eyebrow, name, positioning, intro, portrait } = ABOUT_PAGE_CONTENT.hero
 
   return (
-    <section className="overflow-x-clip bg-forest pt-12 pb-20 sm:pt-16 sm:pb-24 lg:pt-20 lg:pb-28">
+    <section className="overflow-x-clip bg-heritage pt-12 pb-20 sm:pt-16 sm:pb-24 lg:pt-20 lg:pb-28">
       <div className="mx-auto grid max-w-6xl items-center gap-12 px-6 sm:px-8 lg:grid-cols-[58fr_42fr] lg:gap-16 lg:px-12">
         {/* Left Column — Identity & Executive Framing */}
         <div className="animate-fade-up">
           <div className="flex items-center gap-3">
             <span className="h-px w-8 bg-gold" aria-hidden="true" />
-            <p className="text-xs font-semibold tracking-[0.22em] text-gold uppercase">
+            <p className="text-xs font-semibold tracking-[0.22em] text-light-muted uppercase">
               {eyebrow}
             </p>
           </div>
@@ -26,9 +26,9 @@ export default function AboutHero() {
             {positioning}
           </p>
 
-          <div className="my-7 h-px w-16 bg-olive/50" aria-hidden="true" />
+          <div className="my-7 h-px w-16 bg-teal/50" aria-hidden="true" />
 
-          <p className="max-w-[56ch] text-base leading-[1.82] text-sage-muted sm:text-[1.0625rem]">
+          <p className="max-w-[56ch] text-base leading-[1.82] text-light-muted sm:text-[1.0625rem]">
             {intro}
           </p>
         </div>
@@ -37,22 +37,22 @@ export default function AboutHero() {
         <div className="animate-fade-up-delayed relative mx-auto w-full max-w-[380px] lg:mr-0 lg:ml-auto lg:max-w-[400px]">
           <div
             aria-hidden="true"
-            className="pointer-events-none absolute -top-5 -right-4 h-40 w-40 rounded-full bg-olive/30 sm:-top-6 sm:-right-6 sm:h-48 sm:w-48"
+            className="pointer-events-none absolute -top-5 -right-4 h-40 w-40 rounded-full bg-teal/35 sm:-top-6 sm:-right-6 sm:h-48 sm:w-48"
           />
           <div
             aria-hidden="true"
-            className="pointer-events-none absolute top-4 -right-3 -bottom-4 left-4 border border-gold/40 sm:top-5 sm:-right-4 sm:-bottom-5 sm:left-5"
+            className="pointer-events-none absolute top-4 -right-3 -bottom-4 left-4 border border-gold/45 sm:top-5 sm:-right-4 sm:-bottom-5 sm:left-5"
           />
 
-          <figure className="relative z-10 border border-gold/50 bg-cream p-3 shadow-[0_22px_50px_-28px_rgba(20,28,16,0.45)] sm:p-3.5">
-            <div className="overflow-hidden border border-border-beige bg-ivory">
+          <figure className="relative z-10 border border-gold/55 bg-porcelain p-3 shadow-[0_22px_50px_-28px_rgba(18,60,58,0.5)] sm:p-3.5">
+            <div className="overflow-hidden border border-border-muted bg-ivory">
               <img
                 src={portrait.src}
                 alt={portrait.alt}
                 className="aspect-square w-full object-cover object-top"
               />
             </div>
-            <figcaption className="mt-3 flex items-center justify-between border-t border-border-beige pt-2.5 text-[10.5px] font-medium tracking-[0.16em] text-forest/80 uppercase">
+            <figcaption className="mt-3 flex items-center justify-between border-t border-border-muted pt-2.5 text-[10.5px] font-medium tracking-[0.16em] text-heritage/80 uppercase">
               <span>{portrait.caption}</span>
               <span className="h-1.5 w-1.5 rounded-full bg-gold" aria-hidden="true" />
             </figcaption>

@@ -13,7 +13,7 @@ export default function ExpertisePreview() {
   return (
     <section
       id="expertise-preview"
-      className="border-y border-border-beige bg-sage py-20 sm:py-24 lg:py-28"
+      className="border-y border-border-muted bg-sage py-20 sm:py-24 lg:py-28"
     >
       <div className="mx-auto max-w-6xl px-6 sm:px-8 lg:px-12">
         <SectionHeading
@@ -23,17 +23,17 @@ export default function ExpertisePreview() {
         />
 
         {/* Architectural hairline grid */}
-        <div className="mt-12 grid gap-px border border-border-beige bg-border-beige md:grid-cols-2 lg:mt-14">
+        <div className="mt-12 grid gap-px border border-border-muted bg-border-muted md:grid-cols-2 lg:mt-14">
           {domains.map((domain) => (
             <article
               key={domain.number}
-              className="bg-pure p-7 transition-colors duration-200 hover:bg-cream sm:p-8"
+              className="bg-pure p-7 transition-colors duration-200 hover:bg-porcelain sm:p-8"
             >
               <div className="flex items-baseline gap-4">
-                <span className="font-serif text-lg font-medium text-olive">
+                <span className="font-serif text-lg font-medium text-teal">
                   {domain.number}
                 </span>
-                <h3 className="font-serif text-2xl leading-snug font-medium text-forest">
+                <h3 className="font-serif text-2xl leading-snug font-medium text-heritage">
                   {domain.title}
                 </h3>
               </div>

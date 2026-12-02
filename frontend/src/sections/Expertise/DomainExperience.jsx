@@ -2,7 +2,7 @@ import SectionHeading from '../../components/SectionHeading'
 import { EXPERTISE_PAGE_CONTENT } from '../../data/portfolioContent'
 
 /**
- * Technology and industry domain context on Soft Cream background.
+ * Technology and industry domain context on Soft Porcelain background.
  */
 export default function DomainExperience() {
   const { eyebrow, heading, description, pillars } =
@@ -11,7 +11,7 @@ export default function DomainExperience() {
   return (
     <section
       id="domain-experience"
-      className="bg-cream py-20 sm:py-24 lg:py-28"
+      className="bg-porcelain py-20 sm:py-24 lg:py-28"
     >
       <div className="mx-auto max-w-6xl px-6 sm:px-8 lg:px-12">
         <SectionHeading
@@ -20,18 +20,18 @@ export default function DomainExperience() {
           description={description}
         />
 
-        <div className="mt-12 divide-y divide-border-beige border border-border-beige bg-pure lg:mt-14">
+        <div className="mt-12 divide-y divide-border-muted border border-border-muted bg-pure lg:mt-14">
           {pillars.map((pillar) => (
             <article
               key={pillar.number}
-              className="grid gap-5 px-6 py-7 transition-colors duration-200 hover:bg-ivory/60 sm:px-8 sm:py-8 lg:grid-cols-12 lg:items-start lg:gap-10"
+              className="grid gap-5 px-6 py-7 transition-colors duration-200 hover:bg-ivory/70 sm:px-8 sm:py-8 lg:grid-cols-12 lg:items-start lg:gap-10"
             >
               <div className="lg:col-span-5">
                 <div className="flex items-baseline gap-4">
-                  <span className="font-serif text-lg font-medium text-olive">
+                  <span className="font-serif text-lg font-medium text-teal">
                     {pillar.number}
                   </span>
-                  <h3 className="font-serif text-2xl leading-snug font-medium text-forest">
+                  <h3 className="font-serif text-2xl leading-snug font-medium text-heritage">
                     {pillar.title}
                   </h3>
                 </div>
@@ -40,7 +40,7 @@ export default function DomainExperience() {
                   {pillar.tags.map((tag) => (
                     <span
                       key={tag}
-                      className="border border-border-beige bg-sage px-3 py-1 text-[11px] font-medium tracking-[0.1em] text-forest uppercase"
+                      className="border border-border-muted bg-sage px-3 py-1 text-[11px] font-medium tracking-[0.1em] text-heritage uppercase"
                     >
                       {tag}
                     </span>

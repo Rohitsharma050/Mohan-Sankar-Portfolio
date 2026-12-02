@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 
 /**
- * Subtle reading progress indicator fixed directly beneath the sticky Navbar.
+ * Subtle Peacock Teal reading progress indicator fixed directly beneath the sticky Navbar.
  */
 export default function ReadingProgress() {
   const [progress, setProgress] = useState(0)
@@ -32,10 +32,10 @@ export default function ReadingProgress() {
   return (
     <div
       aria-hidden="true"
-      className="sticky top-20 z-40 h-[2px] w-full bg-border-beige/80"
+      className="sticky top-20 z-40 h-[2px] w-full bg-border-muted/85"
     >
       <div
-        className="h-full bg-olive transition-[width] duration-150 ease-out"
+        className="h-full bg-teal transition-[width] duration-150 ease-out"
         style={{ width: `${progress}%` }}
       />
     </div>

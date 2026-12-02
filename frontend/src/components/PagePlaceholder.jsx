@@ -9,14 +9,14 @@ export default function PagePlaceholder({ eyebrow, title, description }) {
   return (
     <section className="bg-ivory py-24 sm:py-32">
       <div className="mx-auto max-w-4xl px-6 sm:px-8 lg:px-12">
-        <div className="border border-border-beige border-t-2 border-t-gold bg-pure p-8 sm:p-12">
+        <div className="border border-border-muted border-t-2 border-t-gold bg-pure p-8 sm:p-12">
           <SectionHeading
             title={eyebrow}
             supportingHeading={title}
             description={description}
           />
 
-          <div className="mt-10 border-t border-border-beige pt-7">
+          <div className="mt-10 border-t border-border-muted pt-7">
             <Button to="/" variant="subtle" className="group">
               <ArrowLeft
                 className="h-3.5 w-3.5 transition-transform duration-200 group-hover:-translate-x-1"

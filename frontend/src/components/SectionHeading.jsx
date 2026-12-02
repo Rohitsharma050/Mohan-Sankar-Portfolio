@@ -1,6 +1,6 @@
 /**
- * Consistent editorial section heading with champagne gold rule, serif display title,
- * and support for both light and dark Olive Heritage sections.
+ * Consistent editorial section heading with Antique Gold rule, serif display title,
+ * and support for both light and dark Heritage Executive sections.
  */
 export default function SectionHeading({
   title,
@@ -17,7 +17,7 @@ export default function SectionHeading({
         <span className="h-px w-8 bg-gold" aria-hidden="true" />
         <p
           className={`text-xs font-semibold tracking-[0.2em] uppercase ${
-            isDark ? 'text-gold' : 'text-olive'
+            isDark ? 'text-light-muted' : 'text-teal'
           }`}
         >
           {title}
@@ -26,7 +26,7 @@ export default function SectionHeading({
 
       <h2
         className={`mt-4 font-serif text-3xl leading-[1.14] font-medium tracking-[-0.015em] sm:text-4xl lg:text-[2.75rem] ${
-          isDark ? 'text-ivory' : 'text-forest'
+          isDark ? 'text-ivory' : 'text-heritage'
         }`}
       >
         {supportingHeading}
@@ -35,7 +35,7 @@ export default function SectionHeading({
       {description && (
         <p
           className={`mt-4 max-w-[58ch] text-base leading-[1.75] ${
-            isDark ? 'text-sage-muted' : 'text-charcoal'
+            isDark ? 'text-light-muted' : 'text-charcoal'
           }`}
         >
           {description}

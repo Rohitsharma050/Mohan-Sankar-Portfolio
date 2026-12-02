@@ -4,7 +4,7 @@ import SectionHeading from '../../components/SectionHeading'
 import { ABOUT_PREVIEW_CONTENT } from '../../data/portfolioContent'
 
 /**
- * Editorial Home page introduction summarizing executive credentials and biography.
+ * Editorial Home page introduction summarizing executive credentials on Warm Ivory.
  */
 export default function AboutPreview() {
   const { eyebrow, heading, summaryParagraphs, credentials, cta } =
@@ -13,7 +13,7 @@ export default function AboutPreview() {
   return (
     <section
       id="about-preview"
-      className="border-b border-border-beige bg-ivory py-20 sm:py-24 lg:py-28"
+      className="border-b border-border-muted bg-ivory py-20 sm:py-24 lg:py-28"
     >
       <div className="mx-auto max-w-6xl px-6 sm:px-8 lg:px-12">
         <div className="grid items-start gap-12 lg:grid-cols-12 lg:gap-14">
@@ -40,18 +40,18 @@ export default function AboutPreview() {
 
           {/* Right column — Editorial credential summary ledger */}
           <aside className="lg:col-span-5 lg:pt-2">
-            <div className="border border-border-beige border-t-2 border-t-gold bg-pure p-7 sm:p-8">
-              <p className="text-[11px] font-semibold tracking-[0.18em] text-olive uppercase">
+            <div className="border border-border-muted border-t-2 border-t-gold bg-pure p-7 sm:p-8">
+              <p className="text-[11px] font-semibold tracking-[0.18em] text-teal uppercase">
                 Executive Snapshot
               </p>
 
-              <dl className="mt-6 divide-y divide-border-beige">
+              <dl className="mt-6 divide-y divide-border-muted">
                 {credentials.map((item) => (
                   <div key={item.label} className="py-4 first:pt-0 last:pb-0">
-                    <dt className="text-[11px] font-medium tracking-[0.14em] text-olive uppercase">
+                    <dt className="text-[11px] font-medium tracking-[0.14em] text-teal uppercase">
                       {item.label}
                     </dt>
-                    <dd className="mt-1.5 font-serif text-[1.25rem] leading-snug font-medium text-forest">
+                    <dd className="mt-1.5 font-serif text-[1.25rem] leading-snug font-medium text-heritage">
                       {item.value}
                     </dd>
                   </div>
